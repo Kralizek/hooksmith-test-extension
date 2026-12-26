@@ -1,3 +1,6 @@
+// Consumers import this file by URL, where this repository's import map does not
+// apply, so the dependency has to be an inline specifier.
+// deno-lint-ignore no-import-prefix
 import type { Condition, Event, Listener } from "jsr:@hooksmith/core@^0.2.0";
 
 export function metadataEquals(
